@@ -1,3 +1,4 @@
 bin/
 .settings/
-.classpath/n.project/n
+.classpath
+.project
